@@ -1,11 +1,15 @@
 ---
-title: "jociepick.github.io"
+title: "Jocie Pickhardt"
+about:
+  template: jolla
+  image: images/headshot.jpg
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/jociepick
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/jocelyn-pickhardt/
+
 ---
-
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
+Masters of Applied Science at the University of British Columbia

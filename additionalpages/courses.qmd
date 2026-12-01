@@ -1,0 +1,9 @@
+---
+title: "Courses"
+format: html
+---
+
+Courses I've taken at UBC:
+
+* [STAT 545A/B - Exploratory Data Analysis](https://ubc-stat.github.io/stat545/)
+* CIVL567 - Water and Sanitation in Low Resource Contexts

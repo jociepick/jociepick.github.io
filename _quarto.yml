@@ -8,6 +8,10 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: additionalpages/courses.qmd
+        text: Courses
+      - href: additionalpages/hobbies.qmd
+        text: My Hobbies
 
 format:
   html:
