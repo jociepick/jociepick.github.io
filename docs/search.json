@@ -7,11 +7,24 @@
     "text": "Masters of Applied Science at the University of British Columbia"
   },
   {
-    "objectID": "additionalpages/courses.html",
-    "href": "additionalpages/courses.html",
-    "title": "Courses",
+    "objectID": "additionalpages/2026 Term 2.html",
+    "href": "additionalpages/2026 Term 2.html",
+    "title": "2026 Term 2",
     "section": "",
-    "text": "Courses I’ve taken at UBC:\n\nSTAT 545A/B - Exploratory Data Analysis\nCIVL567 - Water and Sanitation in Low Resource Contexts"
+    "text": "These are the courses I took next",
+    "crumbs": [
+      "2026 Term 2"
+    ]
+  },
+  {
+    "objectID": "additionalpages/2026 Term 1.html",
+    "href": "additionalpages/2026 Term 1.html",
+    "title": "2026 Term 1",
+    "section": "",
+    "text": "I took these courses first",
+    "crumbs": [
+      "2026 Term 1"
+    ]
   },
   {
     "objectID": "additionalpages/hobbies.html",

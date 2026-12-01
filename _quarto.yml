@@ -5,13 +5,24 @@ project:
 website:
   title: "Welcome!"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home
-      - href: additionalpages/courses.qmd
-        text: Courses
+        text: " " 
+        icon: house-door-fill # found on icons.getbootstrap.com
+      - sidebar:courses
       - href: additionalpages/hobbies.qmd
         text: My Hobbies
+  sidebar:
+    - id: courses
+      title: "Courses"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents:
+        - additionalpages/2026 Term 1.qmd
+        - additionalpages/2026 Term 2.qmd
 
 format:
   html:
