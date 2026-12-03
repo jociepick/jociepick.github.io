@@ -6,23 +6,34 @@ project:
 
 website:
   title: "Welcome"
+  favicon: images/favicon.png
   navbar:
     background: primary
     search: true
     left:
       - href: index.qmd
-        text: " " 
-        icon: house-door-fill # found on icons.getbootstrap.com
+        text: Home 
+        icon: house-door # found on icons.getbootstrap.com
       - href: additionalpages/research.qmd
         text: Research
-      - sidebar:courses
+        icon: flask
+      - text: Courses
+        icon: book
+        menu:
+          - text: "2026 Term 1"
+            href: additionalpages/2026 Term 1.qmd
+          - text: "2026 Term 2"
+            href: additionalpages/2026 Term 2.qmd
       - href: additionalpages/resume.qmd
         text: Resume
+        icon: file-earmark-text
       - href: additionalpages/hobbies.qmd
         text: About Me
+        icon: person
   sidebar:
     - id: courses
       title: "Courses"
+      icon: book
       style: "docked"
       background: light
       collapse-level: 2
