@@ -1,6 +1,13 @@
 ---
-title: "2026 Term 1"
+title: "2026/27 Term 1"
 format: html
 ---
 
-I took these courses first
+| Course | Credits |
+|:------|:-------:|
+| Exploratory Data Analysis | 3 |
+| Water and Sanitation in Low Resource Contexts | 3 |
+
+::: {.callout-note}
+Note that an Environmental Systems Engineering seminar course (1 credit) and MASc Thesis credits (12) were also applied to this term. 
+:::

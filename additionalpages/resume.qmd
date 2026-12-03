@@ -1,0 +1,8 @@
+---
+title: "Resume"
+format: html
+---
+
+```{=html}
+<iframe src="../files/Jocelyn Pickhardt Resume- 2026 copy.pdf#toolbar=0&navpanes=0&scrollbar=0" width="100%" height="800px" sytle="border:none;"></iframe>
+```

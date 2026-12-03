@@ -1,0 +1,13 @@
+---
+title: "Environmental Microbial Biotechnology for Resource Recovery"
+format: html
+---
+
+![](../images/lab-logo.png){fig-align="center" width=300}
+
+### Principal Investigator
+[Dr. Ryan Ziels](https://civil.ubc.ca/ryan-ziels/)
+
+***Our lab is harnessing microbiomes for a sustainable future***\
+Visit the [lab website](https://emberrlab.civil.ubc.ca/) to learn more about our projects
+

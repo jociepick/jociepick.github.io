@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "Welcome!"
+  title: "Welcome"
   navbar:
     background: primary
     search: true
@@ -11,9 +11,13 @@ website:
       - href: index.qmd
         text: " " 
         icon: house-door-fill # found on icons.getbootstrap.com
+      - href: additionalpages/research.qmd
+        text: Research
       - sidebar:courses
+      - href: additionalpages/resume.qmd
+        text: Resume
       - href: additionalpages/hobbies.qmd
-        text: My Hobbies
+        text: About Me
   sidebar:
     - id: courses
       title: "Courses"
@@ -27,7 +31,7 @@ website:
 format:
   html:
     theme:
-      - cosmo
+      - minty
       - brand
     css: styles.css
     toc: true

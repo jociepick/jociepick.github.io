@@ -10,6 +10,16 @@ about:
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/jocelyn-pickhardt/
+    - icon: envelope
+      text: Email
+      href: mailto:jpickhar@student.ubc.ca
 
 ---
-Masters of Applied Science at the University of British Columbia
+*Master's of Applied Science*\
+
+Envionmental Systems Engineering, University of British Columbia
+
+## Education
+MASc in Civil Engineering, University of British Columbia | 2026 - Present\
+
+BSc in Environmental Engineering, University of Vermont | 2022 - 2026
