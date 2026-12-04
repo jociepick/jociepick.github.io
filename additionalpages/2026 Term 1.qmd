@@ -1,13 +1,15 @@
 ---
 title: "2026/27 Term 1"
-format: html
+description: "Courses taken from September 2026 - December 2026"
+order: 1
+image: ../images/term1.jpeg
 ---
 
 | Course | Credits |
 |:------|:-------:|
-| Exploratory Data Analysis | 3 |
+| Exploratory Data Analysis A and B | 3 |
 | Water and Sanitation in Low Resource Contexts | 3 |
 
 ::: {.callout-note}
-Note that an Environmental Systems Engineering seminar course (1 credit) and MASc Thesis credits (12) were also applied to this term. 
+Note that an Environmental Systems Engineering seminar course (1 credit) and MASc Thesis credits (12) is also applied to this term. 
 :::

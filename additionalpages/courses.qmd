@@ -1,0 +1,24 @@
+---
+title: "All Courses"
+listing:
+  contents:
+    - 2026 Term 1.qmd
+    - 2026 Term 2.qmd
+  type: grid
+  grid-columns: 2
+  sort: "order"
+---
+
+| Course | Credits |
+|:------|:-------:|
+| Exploratory Data Analysis A and B | 3 |
+| Water and Sanitation in Low Resource Contexts | 3 |
+| Environment Biotechnology | 3 |
+| Physical - Chemical Treatment Processes | 3 |
+| Microbial Ecology | 6 |
+
+::: {.callout-note}
+Note that an Environmental Systems Engineering seminar course (1 credit) and MASc Thesis credits (12) is also applied to both terms. 
+:::
+
+Curious about specific terms? Choose one of the listing cards below for courses sorted by term. 

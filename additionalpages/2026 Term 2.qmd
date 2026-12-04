@@ -1,14 +1,17 @@
 ---
 title: "2026/27 Term 2"
-format: html
+description: "Planned courses for January 2027 - April 2027"
+order: 2
+image: ../images/term2.jpeg
 ---
 
 | Course | Credits |
 |:------|:-------:|
 | Environment Biotechnology | 3 |
+| Physical - Chemical Treatment Processes | 3 |
 | Microbial Ecology | 6 |
-| Physical - Chemical Treament Processes | 3 |
+
 
 ::: {.callout-note}
-Note that an Environmental Systems Engineering seminar course (1 credit) and MASc Thesis credits (12) were also applied to this term. 
+Note that an Environmental Systems Engineering seminar course (1 credit) and MASc Thesis credits (12) is also applied to this term. 
 :::

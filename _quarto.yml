@@ -6,7 +6,7 @@ project:
 
 website:
   title: "Welcome"
-  favicon: images/favicon.png
+  favicon: images/favicon-mint.png
   navbar:
     background: primary
     search: true
@@ -20,6 +20,8 @@ website:
       - text: Courses
         icon: book
         menu:
+          - text: "All Course Terms"
+            href: additionalpages/courses.qmd
           - text: "2026 Term 1"
             href: additionalpages/2026 Term 1.qmd
           - text: "2026 Term 2"
